@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://*.supabase.co; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar — Você Precisa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="test-banner" role="note">Versão de testes — por favor, não use dados reais. <a href="privacidade.html">Privacidade</a></div>
+<header class="topbar">
+<a class="logo" href="index.html">Você<span>Precisa.</span></a>
+<a class="nav-link" href="index.html">Voltar ao início</a>
+</header>
+<main class="form-wrap">
+<section class="form-panel">
+<span class="eyebrow">BEM-VINDO DE VOLTA</span>
+<h1>Entrar</h1>
+<p>Entre com o e-mail e a senha que escolheu no cadastro.</p>
+<div id="notice" class="notice" hidden></div>
+<form id="login-form">
+<label>E-mail<input name="email" type="email" required maxlength="254" autocomplete="email" placeholder="voce@email.com"></label>
+<label>Senha<input name="password" type="password" required maxlength="128" autocomplete="current-password" placeholder="A sua senha"></label>
+<button class="button primary submit" type="submit">Entrar</button>
+</form>
+<p class="small-note">Ainda não tem conta? <a class="link-accent" href="cadastro.html?tipo=cliente">Preciso de um serviço</a> · <a class="link-accent" href="cadastro.html?tipo=prestador">Quero oferecer serviços</a></p>
+</section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/supa.js"></script>
+<script src="js/common.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

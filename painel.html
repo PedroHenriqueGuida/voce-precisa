@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://*.supabase.co; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel — Você Precisa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="test-banner" role="note">Versão de testes — por favor, não use dados reais. <a href="privacidade.html">Privacidade</a></div>
+<header class="topbar">
+<a class="logo" href="index.html">Você<span>Precisa.</span></a>
+<nav class="nav" id="session-nav"></nav>
+</header>
+<main class="app-wrap">
+<div id="notice" class="notice" hidden></div>
+
+<!-- Cliente -->
+<section id="client-view" hidden>
+<div class="page-head">
+<div><span class="eyebrow">OS MEUS PEDIDOS</span><h1 id="client-hello">Olá</h1><p>Acompanhe aqui os seus pedidos e as propostas dos profissionais.</p></div>
+<a class="button primary" href="pedido-novo.html">+ Novo pedido</a>
+</div>
+<div id="client-cards" class="cards"></div>
+</section>
+
+<!-- Prestador -->
+<section id="provider-view" hidden>
+<div class="page-head">
+<div><span class="eyebrow">PAINEL DO PRESTADOR</span><h1 id="provider-hello">Olá</h1><p id="provider-scope"></p></div>
+<a class="button secondary" href="como-funciona-prestadores.html">Como funciona</a>
+</div>
+<div class="tabs" role="tablist">
+<button class="tab active" data-tab="opportunities" type="button">Novos pedidos <span class="count" id="count-opportunities">0</span></button>
+<button class="tab" data-tab="work" type="button">As minhas propostas <span class="count" id="count-work">0</span></button>
+<button class="tab" data-tab="areas" type="button">Os meus concelhos</button>
+</div>
+<div data-panel="opportunities"><div id="opportunity-cards" class="cards"></div></div>
+<div data-panel="work" hidden><div id="work-cards" class="cards"></div></div>
+<div data-panel="areas" hidden>
+<div class="panel">
+<h2>Concelhos onde trabalha</h2>
+<p>Só recebe pedidos da sua categoria nos concelhos selecionados.</p>
+<div id="areas-notice" class="notice" hidden></div>
+<div id="areas-chips" class="chips"></div>
+<div class="row-actions"><button id="save-areas" class="button primary" type="button">Guardar concelhos</button></div>
+</div>
+</div>
+</section>
+
+<!-- Administração -->
+<section id="admin-view" hidden>
+<div class="panel"><h2>Administração</h2><p>O painel de administração será a próxima etapa. Por agora pode abrir qualquer pedido pelo endereço pedido.html?id=Por agora pode abrir qualquer pedido pelo endereço /pedidos/&lt;número&gt;.lt;númeroPor agora pode abrir qualquer pedido pelo endereço /pedidos/&lt;número&gt;.gt; e gerir as contas no painel do Supabase.</p></div>
+</section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/supa.js"></script>
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

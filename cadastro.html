@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://*.supabase.co; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadastro — Você Precisa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="test-banner" role="note">Versão de testes — por favor, não use dados reais. <a href="privacidade.html">Privacidade</a></div>
+<header class="topbar">
+<a class="logo" href="index.html">Você<span>Precisa.</span></a>
+<nav class="nav"><a class="nav-link" href="index.html">Voltar ao início</a><a class="nav-link" href="entrar.html">Entrar</a></nav>
+</header>
+<main class="form-wrap">
+<section class="form-panel">
+<span class="eyebrow">FAÇA PARTE DA PLATAFORMA</span>
+<h1 id="form-title">Criar cadastro</h1>
+<p id="form-intro">Preencha os seus dados para começar.</p>
+<div id="notice" class="notice" hidden></div>
+<form id="registration-form">
+<label>Nome completo<input name="name" required minlength="2" maxlength="120" autocomplete="name" placeholder="O seu nome"></label>
+<label>E-mail<input name="email" type="email" required maxlength="254" autocomplete="email" placeholder="voce@email.com"></label>
+<label>Telefone<input name="phone" type="tel" required maxlength="40" autocomplete="tel" placeholder="+351 900 000 000"></label>
+<label>Localidade<input name="locality" required maxlength="120" placeholder="Ex.: Cascais"></label>
+<div id="provider-fields" hidden>
+<label>Nome da empresa (opcional)<input name="company" maxlength="150" placeholder="Nome da empresa"></label>
+<label>Categoria do serviço
+<select name="category">
+<option value="">Selecione uma categoria</option>
+<option>Canalização</option><option>Eletricidade</option>
+<option>Limpeza</option><option>Pintura</option>
+<option>Jardinagem</option><option>Construção e remodelação</option>
+<option>Transportes e mudanças</option><option>Outro</option>
+</select>
+</label>
+<span class="field-label">Concelhos onde trabalha</span>
+<p class="help">Só recebe pedidos da sua categoria nos concelhos que escolher. Pode alterar depois no painel.</p>
+<div id="areas" class="chips"></div>
+<label>Descreva os serviços que oferece<textarea name="description" rows="4" maxlength="1500" placeholder="Conte-nos um pouco sobre o seu trabalho"></textarea></label>
+</div>
+<label>Senha<input name="password" type="password" required minlength="8" maxlength="128" autocomplete="new-password" placeholder="Pelo menos 8 caracteres"></label>
+<label>Repita a senha<input name="password_confirm" type="password" required minlength="8" maxlength="128" autocomplete="new-password" placeholder="Repita a senha"></label>
+<div class="consent">
+<label class="checkline">
+<input type="checkbox" name="consent" required disabled>
+<span id="consent-text">A carregar o texto da autorização…</span>
+</label>
+<p class="consent-note">O telefone não é publicado publicamente.</p>
+</div>
+<button class="button primary submit" type="submit" disabled>Concluir cadastro</button>
+</form>
+<p class="small-note">Já tem conta? <a class="link-accent" href="entrar.html">Entrar</a></p>
+<p class="small-note">Os dados serão utilizados para gerir o cadastro e permitir a intermediação de serviços. Consulte a nossa <a class="link-accent" href="privacidade.html">informação de privacidade</a>.</p>
+</section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/supa.js"></script>
+<script src="js/common.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>

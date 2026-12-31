@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://*.supabase.co; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novo pedido — Você Precisa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="test-banner" role="note">Versão de testes — por favor, não use dados reais. <a href="privacidade.html">Privacidade</a></div>
+<header class="topbar">
+<a class="logo" href="index.html">Você<span>Precisa.</span></a>
+<nav class="nav" id="session-nav"></nav>
+</header>
+<main class="form-wrap">
+<section class="form-panel">
+<a class="back-link" href="painel.html">← Os meus pedidos</a>
+<span class="eyebrow" style="display:block">NOVO PEDIDO</span>
+<h1>Do que precisa?</h1>
+<p>Descreva o serviço e envie fotografias. Os profissionais da sua zona recebem o pedido e enviam propostas com um valor estimado.</p>
+<div id="notice" class="notice" hidden></div>
+<form id="request-form" novalidate>
+<label>Tipo de serviço
+<select name="category" required><option value="">Selecione</option></select>
+</label>
+<label>Concelho onde será feito o serviço
+<select name="municipality" required><option value="">Selecione</option></select>
+</label>
+<label>Zona ou freguesia (opcional)<input name="area_detail" maxlength="120" placeholder="Ex.: Benfica, perto do metro"></label>
+<label>Descreva o que precisa
+<textarea name="description" rows="5" required minlength="10" maxlength="2000" placeholder="Ex.: A torneira da cozinha pinga há uma semana e o sifão tem uma fuga."></textarea>
+</label>
+<label>Fotografias (até 3, opcional)
+<input name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+</label>
+<p class="help">JPEG, PNG ou WebP, até 5 MB cada. As fotografias só são vistas pelos profissionais que recebem o seu pedido.</p>
+<div id="previews" class="photo-previews"></div>
+<div class="consent">
+<label class="checkline">
+<input type="checkbox" name="consent" disabled>
+<span id="consent-text">A carregar o texto da autorização…</span>
+</label>
+<p class="consent-note">O seu telefone não é mostrado a ninguém até aceitar uma proposta.</p>
+</div>
+<button class="button primary submit" type="submit" disabled>Publicar pedido</button>
+</form>
+</section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/supa.js"></script>
+<script src="js/common.js"></script>
+<script src="js/request_new.js"></script>
+</body>
+</html>
